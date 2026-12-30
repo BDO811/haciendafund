@@ -810,6 +810,6 @@ h1, h2, h3, h4 {
 /* --------------------------------------------------------- people page -- */
 .team--3 { grid-template-columns: repeat(3, 1fr); }
 .person--photo { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
-.person__img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; background: #5a616c; }
+.person__img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; background: #5a616c; object-position: center top; }
 .person__body { padding: var(--space-6); }
 @media (max-width: 960px) { .team--3 { grid-template-columns: 1fr; max-width: 520px; } }
